@@ -1,38 +1,330 @@
-body {
-  background-color: #1c1c1c;
-  color: #ffffff;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
+/* Add font files for JetBrains Mono NL */
+@font-face {
+  font-family: 'JetBrains Mono NL';
+  src: url('fonts/jetbrains-mono-nl.woff2') format('woff2'),
+       url('fonts/jetbrains-mono-nl.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
 }
 
-.landing-page-1 {
-  text-align: center;
-  padding: 20px;
+/* Add font files for Segoe Fluent Icons */
+@font-face {
+  font-family: 'Segoe Fluent Icons';
+  src: url('fonts/segoe-fluent-icons.woff2') format('woff2'),
+       url('fonts/segoe-fluent-icons.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Add font files for VGA 9x16 */
+@font-face {
+  font-family: 'VGA 9x16';
+  src: url('fonts/vga-9x16.woff2') format('woff2'),
+       url('fonts/vga-9x16.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --font-family-jetbrains-mono-nl: 'JetBrains Mono NL', sans-serif;
+  --font-family-segoe-fluent-icons: 'Segoe Fluent Icons', sans-serif;
+  --font-family-vga-9x16: 'VGA 9x16', sans-serif;
+  --text-white: rgba(255, 255, 255, 1);
+  --text-rgb-152-173-255: rgba(152, 173, 255, 1);
+  --text-rgb-218-226-255: rgba(218, 226, 255, 1);
+  --text-rgb-34-255-0: rgba(34, 255, 0, 1);
+}
+
+.text-white {
+  color: var(--text-white);
+}
+
+.text-rgb-152-173-255 {
+  color: var(--text-rgb-152-173-255);
+}
+
+.text-rgb-218-226-255 {
+  color: var(--text-rgb-218-226-255);
+}
+
+.text-rgb-34-255-0 {
+  color: var(--text-rgb-34-255-0);
+}
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #1c1c1c; /* Match dark terminal theme */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Prototype Links */
+a.prototype-link {
+  text-decoration: none;
+  color: inherit;
+  display: contents;
 }
 
 .text-3 {
-  color: #1793d1;
-  font-size: 3rem;
-  letter-spacing: 4px;
-  margin-bottom: 5px;
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.5);
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 80px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.arch-linux-2 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
 }
 
 .text-4 {
-  color: #aaaaaa;
-  font-size: 1.2rem;
-  margin-top: 0;
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: right;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 40px;
+  text-decoration: none;
+  text-transform: none;
 }
 
 .text-5 {
-  font-family: monospace;
-  color: #1793d1;
-  font-size: 14px;
-  line-height: 1.2;
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  box-shadow: 3px 8px 4px 0px rgba(0,0,0,0.5);
   text-align: left;
-  display: inline-block;
-  margin-top: 20px;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.landing-page-1 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.text-8 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.5);
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 80px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.arch-linux {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.rectangle-1-10 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  border: 1px solid rgba(255, 255, 255, 0.5799999833106995);
+  border-radius: 79px;
+}
+
+.text-11 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: center;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 50px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-white);
+}
+
+.group-1-9 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.text-12 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: right;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 40px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.text-13 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  box-shadow: 3px 8px 4px 0px rgba(0,0,0,0.5);
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.landing-page-6 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.text-15 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.5);
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 80px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-rgb-152-173-255);
+}
+
+.image-3-16 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  width: 100%;
+  height: auto;
+}
+
+.image-1-17 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  width: 100%;
+  height: auto;
+}
+
+.rectangle-1-19 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  border: 1px solid rgba(255, 255, 255, 0.5799999833106995);
+  border-radius: 79px;
+}
+
+.text-20 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: center;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 36px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-white);
+}
+
+.vector-22 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  border: none;
+  outline: none;
+}
+
+.grommet-icons-next-21 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.group-2-18 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.image-2-24 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  width: 100%;
+  height: auto;
+}
+
+.text-25 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 50px;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.kde-23 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+}
+
+.text-26 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: left;
+  font-family: var(--font-family-jetbrains-mono-nl);
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-rgb-152-173-255);
+}
+
+/* Correct Media Queries (Separated from Selector Blocks) */
+@media (max-width: 1440px) {
+  .landing-page-1, .landing-page-6 {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-page-1, .landing-page-6 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
 }
